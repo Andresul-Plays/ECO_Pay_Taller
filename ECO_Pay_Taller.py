@@ -1,4 +1,3 @@
-
 """Modulo de procesamiento de pagos ECO-Pay v1.0"""
 
 def procesar_pago(monto: float, cuenta_origen: str, codigo_validacion: str) -> dict:
